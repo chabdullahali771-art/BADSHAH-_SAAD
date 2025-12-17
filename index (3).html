@@ -1,0 +1,159 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Haleema</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    color:white;
+    text-align:center;
+}
+
+.page{
+    display:none;
+    min-height:100vh;
+    padding:70px 20px;
+}
+
+.active{
+    display:block;
+}
+
+/* PAGE BACKGROUNDS */
+#p1{background:linear-gradient(135deg,#ff758c,#ff7eb3);}
+#p2{background:linear-gradient(135deg,#ff9a9e,#fad0c4);}
+#p3{background:linear-gradient(135deg,#a18cd1,#fbc2eb);}
+#p4{background:linear-gradient(135deg,#fddb92,#d1fdff);}
+
+h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hb{
+    font-size:38px;
+    font-weight:bold;
+    text-shadow:0 0 10px #fff;
+}
+
+/* HEAVY STYLISH NAME */
+.name{
+    font-size:65px;
+    font-weight:900;
+    background:linear-gradient(
+        90deg,
+        red,
+        orange,
+        yellow,
+        lime,
+        cyan,
+        blue,
+        violet
+    );
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 0 20px rgba(255,255,255,0.5);
+    margin:20px 0;
+}
+
+p{
+    font-size:20px;
+}
+
+button{
+    padding:12px 28px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    background:#ff4081;
+    color:white;
+    cursor:pointer;
+    margin:20px;
+}
+
+button:hover{
+    background:#e91e63;
+}
+
+.emoji{
+    font-size:50px;
+    margin:20px;
+}
+
+.footer{
+    margin-top:40px;
+    font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="p1">
+    <div class="hb">🎂 HAPPY BIRTHDAY 🎂</div>
+    <div class="name">HALEEMA</div>
+    <p>
+        Aaj tumhara special din hai 💖<br>
+        Chalo is pyare se surprise ko start karein ✨
+    </p>
+    <button onclick="next(1)">Next ➡️</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="p2">
+    <h1>🎉 Many Many Happy Returns 🎉</h1>
+    <div class="emoji">🎂 🎈 🎁 🥳</div>
+    <p>
+        Allah Pak tumhari zindagi<br>
+        khushiyon aur kamyabi se bhar de 🌸
+    </p>
+    <button onclick="prev(2)">⬅ Back</button>
+    <button onclick="next(2)">Next ➡️</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="p3">
+    <h1>💖 Special Dua 💖</h1>
+    <p>
+        My Queen 👑<br>
+        Allah Pak tumhein hamesha<br>
+        salamat aur khush rakhe 🤍<br>
+        Ameen 🤲
+    </p>
+    <div class="emoji">💕 💞 💗</div>
+    <button onclick="prev(3)">⬅ Back</button>
+    <button onclick="next(3)">Next ➡️</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="p4">
+    <h1>🎊 Enjoy Your Day 🎊</h1>
+    <div class="name">HALEEMA</div>
+    <div class="emoji">🎉 🎂 🎈 🎁 🥳</div>
+
+    <div class="footer">
+        Once Again Happy Birthday 💕<br>
+        — Ameer Hassan Jutt
+    </div>
+
+    <button onclick="prev(4)">⬅ Back</button>
+</div>
+
+<script>
+function next(n){
+    document.getElementById("p"+n).classList.remove("active");
+    document.getElementById("p"+(n+1)).classList.add("active");
+}
+function prev(n){
+    document.getElementById("p"+n).classList.remove("active");
+    document.getElementById("p"+(n-1)).classList.add("active");
+}
+</script>
+
+</body>
+</html>
+
